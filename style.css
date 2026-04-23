@@ -1,0 +1,26 @@
+#navegaçao{
+    text-align: center;
+    background-color: rgb(222, 183, 194);
+    color: rgb(234, 240, 246);
+}
+h1{ 
+    text-align: center;
+    color: aliceblue;
+    background-color: rgb(226, 163, 211);
+}
+.externo{ 
+    background-color: rgb(233, 167, 222);
+    color: rgb(85, 13, 79); 
+    text-align: center;
+}
+
+#brasil-img-globo{
+    text-align: center;
+}
+#colombia-img-globo{
+    text-align: center;
+}
+#mexico-img-globo
+{
+    text-align: center;
+}
